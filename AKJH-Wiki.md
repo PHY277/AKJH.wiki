@@ -53,11 +53,16 @@ Here, you'll find everything you need regarding Experiment 3 - Optical Spectrosc
 
 ### Our graph
 
-### Found Graph
-
-### "C" Conclusion
 
 ## Tube "B"
 
 
 ## Tube "E"
+
+# Analysis
+
+## Tube "C"
+
+### Found Graph
+
+### "C" Conclusion
