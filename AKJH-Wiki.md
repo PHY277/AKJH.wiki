@@ -153,6 +153,9 @@ The index indicates the order of which the line was measured from the zero point
 
 ### Our Graph vs Found Graph:
 
+<img src="https://github.com/user-attachments/assets/cdec51f2-6b2a-4959-8005-2f702ffebd9c" width="600" height="400" />
+<img src="https://github.com/user-attachments/assets/9872a892-db98-433a-8018-e95b3149cdd8" width="600" height="400" />
+
 ### Visual Comparison:
 Both tubes are labeled. On the left side is the Unknown "C", the right is Nitrogen (N^2)!
 
@@ -165,6 +168,9 @@ Both tubes are labeled. On the left side is the Unknown "C", the right is Nitrog
 
 ### Our Graph vs Found Graph:
 
+<img src="https://github.com/user-attachments/assets/1df2e591-b531-41f4-855d-9b76f3b6d02a" width="600" height="400" />
+<img src="https://github.com/user-attachments/assets/be131659-8b85-4f51-af1a-32d069915ea0" width="600" height="400" />
+
 ### Visual Comparison:
 Both tubes are labeled. On the left side is the Unknown "B", the right is Neon (Ne)!
 
@@ -176,6 +182,9 @@ Both tubes are labeled. On the left side is the Unknown "B", the right is Neon (
 ## Tube "E"
 
 ### Our Graph vs Found Graph:
+
+<img src="https://github.com/user-attachments/assets/048b11e9-71a7-4fc0-be30-2313c6f25fd9" width="600" height="400" />
+<img src="https://github.com/user-attachments/assets/48c06aa7-2f0a-4743-b446-0c1a38e82116" width="600" height="400" />
 
 ### Visual Comparison:
 Both tubes are labeled. On the left side is the Unknown "E", the right is Helium (He)!
