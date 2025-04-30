@@ -1,5 +1,6 @@
 # Welcome to the AKJH wiki!
-## Here, you'll find everything you need regarding Experiment 3 - Optical Spectroscopy
+Here, you'll find everything you need regarding Experiment 3 - Optical Spectroscopy
+## Introduction
 ### Motivation:
 - Quantum Physics: The spectra of an element relates to the orbitals of the atom and the energy release of electrons as they jump from orbital to orbital. In quantum physics, they look at that kind of thing a lot!
 - Atomic Structure: Guess what....different elements have different orbitals! See Quantum Physics above for more.
@@ -44,3 +45,4 @@
 4. Repeat for each emission line for that particular discharge tube (either to the left or to the right of the "zero").
 5. Compare with the emission spectrums of the known elements and use them to discover our unknown! Repeat each step for all unknown tubes.
 
+## Data
