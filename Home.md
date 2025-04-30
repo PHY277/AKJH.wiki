@@ -4,6 +4,11 @@
 - Quantum Physics: The spectra of an element relates to the orbitals of the atom and the energy release of electrons as they jump from orbital to orbital. In quantum physics, they look at that kind of thing a lot!
 - Atomic Structure: Guess what....different elements have different orbitals! See Quantum Physics above for more.
 - Astronomy: Stellar Spectra is used very frequently to identify the chemical composition of stars! It pertains to many fields of research as a result, hence why it's important within our lab.
+
+<img src="https://github.com/user-attachments/assets/8406b11a-646b-4173-8594-28b0c10c7eaa" width="175" height="175" />
+<img src="https://github.com/user-attachments/assets/5fd25765-1add-4a7f-988c-d5eb380851e4" width="500" height="175" />
+
+
 ### Safety:
 - No food or drink in the lab
 - Carry tubes in boxes
@@ -22,11 +27,11 @@
 - Power Supply
 
 
-<img src="https://github.com/user-attachments/assets/7d5df72b-7e53-4aa7-9f73-81a6867cbced" width="200" height="175" />
-<img src="https://github.com/user-attachments/assets/2ea39d73-4be8-42e4-b11d-222eae19e1a0" width="175" height="175" />
-<img src="https://github.com/user-attachments/assets/b133a389-81f3-485e-b718-1fc686ccca7a" width="150" height="175" />
-<img src="https://github.com/user-attachments/assets/b097b124-58d0-4e42-88d3-c8263d3e83b4" width="175" height="175" />
-<img src="https://github.com/user-attachments/assets/7e3e4546-2c05-4f59-bb94-9d148e9cfbe9" width="175" height="175" />
 
 
+<img src="https://github.com/user-attachments/assets/865e0215-8f60-4412-bab0-6d0561ed76db" width="200" height="175" />
+<img src="https://github.com/user-attachments/assets/eb8ca170-902f-43f0-bc74-e7e4663c8933" width="175" height="175" />
+<img src="https://github.com/user-attachments/assets/7d166461-1e2e-4024-b2a8-c9e68e74c723" width="150" height="175" />
+<img src="https://github.com/user-attachments/assets/a29f1248-7af2-4d25-a263-9362362fa1f6" width="175" height="175" />
+<img src="https://github.com/user-attachments/assets/0b5fd358-f762-4083-bec4-fd8704b35744" width="175" height="175" />
 
