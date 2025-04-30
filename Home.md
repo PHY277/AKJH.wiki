@@ -35,3 +35,11 @@
 <img src="https://github.com/user-attachments/assets/a29f1248-7af2-4d25-a263-9362362fa1f6" width="175" height="175" />
 <img src="https://github.com/user-attachments/assets/0b5fd358-f762-4083-bec4-fd8704b35744" width="175" height="175" />
 
+
+
+### Goals:
+1. Find our zero-point using the telescope – where the crosshair lines of the eyepiece center the discharge tube's emitted light. 
+2. Pick an emission line by moving the telescope, center it with the crosshair lines of the eyepiece, and take note of the angle the telescope is at.  
+3. Solve for the line's wavelength using the equation : λ = [ 1660 nm * sin ( θ ) ] / n 
+4. Repeat for each emission line. 
+5. Compare with the emission spectrums of known elements and use them to discover our 2 unknowns!
