@@ -1,6 +1,9 @@
 # Welcome to the AKJH wiki!
 ## Here, you'll find everything you need regarding Experiment 3 - Optical Spectroscopy
-
+### Motivation:
+- Quantum Physics: The spectra of an element relates to the orbitals of the atom and the energy release of electrons as they jump from orbital to orbital. In quantum physics, they look at that kind of thing a lot!
+- Atomic Structure: Guess what....different elements have different orbitals! See Quantum Physics above for more.
+- Astronomy: Stellar Spectra is used very frequently to identify the chemical composition of stars! It pertains to many fields of research as a result, hence why it's important within our lab.
 ### Safety:
 - No food or drink in the lab
 - Carry tubes in boxes
@@ -11,7 +14,7 @@
 2. Identify at least 2 unknown elements based on observed spectra.
 3. Understand how observed spectra relates to elements in discharge tubes
 
-### Equipment
+### Equipment:
 - Spectrometer (Model SP - 9268A)
 - Diffraction Grating (600 lines/mm)
 - Mounting Clamps and Post
