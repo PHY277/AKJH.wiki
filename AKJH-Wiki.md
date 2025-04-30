@@ -46,7 +46,7 @@ Here, you'll find everything you need regarding Experiment 3 - Optical Spectrosc
 4. Repeat for each emission line for that particular discharge tube (either to the left or to the right of the "zero").
 5. Compare with the emission spectrums of the known elements and use them to discover our unknown! Repeat each step for all unknown tubes.
 
-# Data
+# Raw Data
 The zero point for each tube was at θ = 237.4 degrees!
 The index indicates the order of which the line was measured from the zero point in the left direction.
 ## Tube "C"
