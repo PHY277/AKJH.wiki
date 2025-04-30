@@ -97,6 +97,8 @@ The index indicates the order of which the line was measured from the zero point
 
 ## Tube "B"
 
+### Table
+
 |Index|Δθ|λ|
 |-|-|-|
 |1|17.400000|496.407715|
@@ -134,6 +136,8 @@ The index indicates the order of which the line was measured from the zero point
 
 ## Tube "E"
 
+### Table
+
 |Index|Δθ|λ|
 |-|-|-|
 |1|13.400000|384.701520|
@@ -155,6 +159,33 @@ The index indicates the order of which the line was measured from the zero point
 
 ## Tube "C"
 
+### Visual Comparison:
+Both tubes are labeled. On the left side is the Unknown "C", the right is N^2
+
+<img src="https://github.com/user-attachments/assets/a1c10d1f-3342-46a9-bdcb-5e44e184d15a" width="130" height="200" />
+<img src="https://github.com/user-attachments/assets/dcae8e3e-66c6-44dd-a026-c1f124d5875b" width="130" height="200" />
+
 ### Found Graph
 
 ### "C" Conclusion
+
+## Tube "B"
+
+### Visual Comparison:
+Both tubes are labeled. On the left side is the Unknown "B", the right is Ne
+
+<img src="https://github.com/user-attachments/assets/d41f5ce3-ff37-4c0e-9990-f0a3b26ddc39" width="130" height="200" />
+<img src="https://github.com/user-attachments/assets/89ed22f8-e517-4ebf-b641-423bf39a15be" width="130" height="200" />
+
+
+### Found Graph
+
+### "B" Conclusion
+
+## Tube "E"
+
+### Visual Comparison:
+
+### Found Graph
+
+### "E" Conclusion
