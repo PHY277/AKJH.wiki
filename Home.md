@@ -19,11 +19,11 @@
 - Power Supply
 
 
-<img src="https://github.com/user-attachments/assets/7d5df72b-7e53-4aa7-9f73-81a6867cbced" width="250" height="200" />
-<img src="https://github.com/user-attachments/assets/2ea39d73-4be8-42e4-b11d-222eae19e1a0" width="200" height="200" />
-<img src="https://github.com/user-attachments/assets/b133a389-81f3-485e-b718-1fc686ccca7a" width="175" height="200" />
-<img src="https://github.com/user-attachments/assets/b097b124-58d0-4e42-88d3-c8263d3e83b4" width="200" height="200" />
-<img src="https://github.com/user-attachments/assets/7e3e4546-2c05-4f59-bb94-9d148e9cfbe9" width="200" height="200" />
+<img src="https://github.com/user-attachments/assets/7d5df72b-7e53-4aa7-9f73-81a6867cbced" width="200" height="175" />
+<img src="https://github.com/user-attachments/assets/2ea39d73-4be8-42e4-b11d-222eae19e1a0" width="175" height="175" />
+<img src="https://github.com/user-attachments/assets/b133a389-81f3-485e-b718-1fc686ccca7a" width="150" height="175" />
+<img src="https://github.com/user-attachments/assets/b097b124-58d0-4e42-88d3-c8263d3e83b4" width="175" height="175" />
+<img src="https://github.com/user-attachments/assets/7e3e4546-2c05-4f59-bb94-9d148e9cfbe9" width="175" height="175" />
 
 
 
