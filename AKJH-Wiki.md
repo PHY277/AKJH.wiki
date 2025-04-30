@@ -149,6 +149,10 @@ The index indicates the order of which the line was measured from the zero point
 
 # Analysis
 
+For the graphed spectra, the wavelengths are directly from the tables in the section Data! The x-axis are the wavelengths in nanometers with the y-axis being irrelevant. Under each heading, the top graph will be the experimental with the values of the bottom graph being taken directly from the NIST database.
+
+As for the photographed discharge tubes, it's good to note that they appear slightly different in-person compared to online. What may not be a phenomenal indicator of what the "Unknowns" are online, was very useful when initially taking data.
+
 ## Tube "C"
 
 ### Our Graph vs Found Graph:
