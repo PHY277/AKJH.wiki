@@ -89,11 +89,6 @@ The index indicates the order of which the line was measured from the zero point
  |32 |22.800000| 643.275874| 
  |33 |23.200000| 653.943570| 
  |34 |23.500000| 661.923454| 
-        
-
-
-### Our graph
-
 
 ## Tube "B"
 
@@ -132,8 +127,6 @@ The index indicates the order of which the line was measured from the zero point
 |29|24.300000|683.113835|
 |30|24.700000|693.659343|
 
-
-
 ## Tube "E"
 
 ### Table
@@ -153,7 +146,6 @@ The index indicates the order of which the line was measured from the zero point
 |11|20.600000|584.057136|
 |12|23.400000|659.265498|
 |13|24.700000|693.659343|
-
 
 # Analysis
 
@@ -186,5 +178,9 @@ Both tubes are labeled. On the left side is the Unknown "B", the right is Neon (
 ### Our Graph vs Found Graph:
 
 ### Visual Comparison:
+Both tubes are labeled. On the left side is the Unknown "E", the right is Helium (He)!
+
+<img src="https://github.com/user-attachments/assets/98e69da9-ec4e-408c-8f20-8555d5621014" width="260" height="400" />
+<img src="https://github.com/user-attachments/assets/edac3a80-c4ef-40f9-a2ca-a5b961419c2f" width="260" height="400" />
 
 ### "E" Conclusion
