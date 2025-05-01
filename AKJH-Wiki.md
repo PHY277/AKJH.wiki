@@ -163,6 +163,8 @@ As for the photographed discharge tubes, it's good to note that they appear slig
 ### Visual Comparison:
 Both tubes are labeled. On the left side is the Unknown "C", the right is Nitrogen (N^2)!
 
+In the thin part of both tubes, a pinkish-peach light is being emitted. Near each pole where the thin part becomes thick, there is a white/orange (center) to purple (shell) ombre that appears within both tubes. *
+
 <img src="https://github.com/user-attachments/assets/a1c10d1f-3342-46a9-bdcb-5e44e184d15a" width="260" height="400" />
 <img src="https://github.com/user-attachments/assets/dcae8e3e-66c6-44dd-a026-c1f124d5875b" width="260" height="400" />
 
@@ -178,6 +180,8 @@ Both tubes are labeled. On the left side is the Unknown "C", the right is Nitrog
 ### Visual Comparison:
 Both tubes are labeled. On the left side is the Unknown "B", the right is Neon (Ne)!
 
+In both tubes, a bright, saturated, red is being emitted from both the thin and thick parts of each tube. There is little to no variation within both the tubes and the light being emitted. *
+
 <img src="https://github.com/user-attachments/assets/d41f5ce3-ff37-4c0e-9990-f0a3b26ddc39" width="260" height="400" />
 <img src="https://github.com/user-attachments/assets/89ed22f8-e517-4ebf-b641-423bf39a15be" width="260" height="400" />
 
@@ -192,6 +196,8 @@ Both tubes are labeled. On the left side is the Unknown "B", the right is Neon (
 
 ### Visual Comparison:
 Both tubes are labeled. On the left side is the Unknown "E", the right is Helium (He)!
+
+In both tubes, a peach light is being emitted. In the thin parts of both tubes, the light appears to be whiter. In-person, the colors are a bit paler than the photos give off - yet the saturation in both the "E" tube and the "He" tube doesn't affect the visual disparities between the two. *
 
 <img src="https://github.com/user-attachments/assets/98e69da9-ec4e-408c-8f20-8555d5621014" width="260" height="400" />
 <img src="https://github.com/user-attachments/assets/edac3a80-c4ef-40f9-a2ca-a5b961419c2f" width="260" height="400" />
