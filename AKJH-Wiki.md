@@ -1,9 +1,9 @@
 Welcome to the AKJH wiki!
 
-Here, you'll find everything you need regarding Experiment 3 - Optical Spectroscopy
+Here, you'll find everything you need regarding our 3rd experiment - "Optical Spectroscopy"!
 # Introduction
 ### Motivation:
-- Quantum Physics: The spectra of an element relates to the orbitals of the atom and the energy release of electrons as they jump from orbital to orbital. In quantum physics, they look at that kind of thing a lot!
+- Quantum Physics: The spectrum of an element relates to the orbitals of the atom and the energy release of electrons as they jump from orbital to orbital. In quantum physics, they look at that kind of thing a lot!
 - Atomic Structure: Guess what....different elements have different orbitals! See Quantum Physics above for more.
 - Astronomy: Stellar Spectra is used very frequently to identify the chemical composition of stars! It pertains to many fields of research as a result, hence why it's important within our lab.
 
