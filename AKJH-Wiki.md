@@ -2,7 +2,7 @@ Welcome to the AKJH wiki!
 
 Here, you'll find everything you need regarding our 3rd experiment - "Optical Spectroscopy"!
 # Introduction
-### Motivation:
+### Motivation
 - Quantum Physics: The spectrum of an element relates to the orbitals of the atom and the energy release of electrons as they jump from orbital to orbital. In quantum physics, they look at that kind of thing a lot!
 - Atomic Structure: Guess what....different elements have different orbitals! See Quantum Physics above for more.
 - Astronomy: Stellar Spectra is used very frequently to identify the chemical composition of stars! It pertains to many fields of research as a result, hence why it's important within our lab.
@@ -11,17 +11,17 @@ Here, you'll find everything you need regarding our 3rd experiment - "Optical Sp
 <img src="https://github.com/user-attachments/assets/5fd25765-1add-4a7f-988c-d5eb380851e4" width="500" height="175" />
 
 
-### Safety:
+### Safety
 - No food or drink in the lab
 - Carry tubes in boxes
 - Let tubes cool before handling
 - Turn off power supply when not in use
-### Goals:
+### Goals
 1. Find differing wavelengths of the differing emission lines.
 2. Identify at least 2 unknown elements based on observed spectra.
 3. Understand how observed spectra relates to elements in discharge tubes
 
-### Equipment:
+### Equipment
 - Spectrometer (Model SP - 9268A)
 - Diffraction Grating (600 lines/mm)
 - Mounting Clamps and Post
@@ -39,7 +39,7 @@ Here, you'll find everything you need regarding our 3rd experiment - "Optical Sp
 
 
 
-### Procedure:
+### Procedure
 1. Find our zero-point using the telescope – where the crosshair lines of the eyepiece center the discharge tube's emitted light. 
 2. Pick an emission line by moving the telescope, center it with the crosshair lines of the eyepiece, and take note of the angle the telescope is at.  
 3. Solve for the line's wavelength using the equation: $$λ = {{1660nm * sin(Δθ)} \over n}$$
@@ -52,15 +52,15 @@ Data Table:
 The zero point for each tube was at θ = 237.4 degrees!
 The index indicates the order of which the line was measured from the zero point in the left direction.
 
-Our Graph vs Found Graph:
+Our Graph vs Found Graph
 For the graphed spectra, the wavelengths are directly from the tables in the section Data! The x-axis are the wavelengths in nanometers with the y-axis being irrelevant. Under each heading, the left graph will be the experimental with the values of the right graph being taken directly from the NIST database.
 
-Visual Comparison:
+Visual Comparison
 As for the photographed discharge tubes, it's good to note that they appear slightly different in-person compared to online. What may not be a phenomenal indicator of what the "Unknowns" are digitally, was very useful when initially taking data.
 
 ## Tube "C"
 
-### Data Table
+### Data Table (C)
 
 |Index|Δθ|λ|
 |-|-|-|
@@ -99,12 +99,12 @@ As for the photographed discharge tubes, it's good to note that they appear slig
  |33 |23.200000| 653.943570| 
  |34 |23.500000| 661.923454| 
 
-### Our Graph vs Found Graph:
+### Our Graph vs Found Graph (C)
 
 <img src="https://github.com/user-attachments/assets/cdec51f2-6b2a-4959-8005-2f702ffebd9c" width="600" height="400" />
 <img src="https://github.com/user-attachments/assets/9872a892-db98-433a-8018-e95b3149cdd8" width="600" height="400" />
 
-### Visual Comparison:
+### Visual Comparison (C)
 Both tubes are labeled. On the left side is the Unknown "C", the right is Nitrogen (N^2)!
 
 In the thin part of both tubes, a pinkish-peach light is being emitted. Near each pole where the thin part becomes thick, there is a white/orange (center) to purple (shell) ombre that appears within both tubes. *
@@ -116,7 +116,7 @@ In the thin part of both tubes, a pinkish-peach light is being emitted. Near eac
 
 ## Tube "B"
 
-### Data Table
+### Data Table (B)
 
 |Index|Δθ|λ|
 |-|-|-|
@@ -151,12 +151,12 @@ In the thin part of both tubes, a pinkish-peach light is being emitted. Near eac
 |29|24.300000|683.113835|
 |30|24.700000|693.659343|
 
-### Our Graph vs Found Graph:
+### Our Graph vs Found Graph (B)
 
 <img src="https://github.com/user-attachments/assets/1df2e591-b531-41f4-855d-9b76f3b6d02a" width="600" height="400" />
 <img src="https://github.com/user-attachments/assets/be131659-8b85-4f51-af1a-32d069915ea0" width="600" height="400" />
 
-### Visual Comparison:
+### Visual Comparison (B)
 Both tubes are labeled. On the left side is the Unknown "B", the right is Neon (Ne)!
 
 In both tubes, a bright, saturated, red is being emitted from both the thin and thick parts of each tube. There is little to no variation within both the tubes and the light being emitted. *
@@ -168,7 +168,7 @@ In both tubes, a bright, saturated, red is being emitted from both the thin and 
 
 ## Tube "E"
 
-### Data Table
+### Data Table (E)
 
 |Index|Δθ|λ|
 |-|-|-|
@@ -186,12 +186,12 @@ In both tubes, a bright, saturated, red is being emitted from both the thin and 
 |12|23.400000|659.265498|
 |13|24.700000|693.659343|
 
-### Our Graph vs Found Graph:
+### Our Graph vs Found Graph (E)
 
 <img src="https://github.com/user-attachments/assets/048b11e9-71a7-4fc0-be30-2313c6f25fd9" width="600" height="400" />
 <img src="https://github.com/user-attachments/assets/48c06aa7-2f0a-4743-b446-0c1a38e82116" width="600" height="400" />
 
-### Visual Comparison:
+### Visual Comparison (E)
 Both tubes are labeled. On the left side is the Unknown "E", the right is Helium (He)!
 
 In both tubes, a peach light is being emitted. In the thin parts of both tubes, the light appears to be whiter. In-person, the colors are a bit paler than the photos give off - yet the saturation in both the "E" tube and the "He" tube doesn't affect the visual disparities between the two. *
