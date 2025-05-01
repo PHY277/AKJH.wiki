@@ -57,7 +57,7 @@ As for the photographed discharge tubes, it's good to note that they appear slig
 
 ## Tube "C"
 
-### Table
+### Data Table
 
 |Index|Δθ|λ|
 |-|-|-|
@@ -113,7 +113,7 @@ In the thin part of both tubes, a pinkish-peach light is being emitted. Near eac
 
 ## Tube "B"
 
-### Table
+### Data Table
 
 |Index|Δθ|λ|
 |-|-|-|
@@ -165,7 +165,7 @@ In both tubes, a bright, saturated, red is being emitted from both the thin and 
 
 ## Tube "E"
 
-### Table
+### Data Table
 
 |Index|Δθ|λ|
 |-|-|-|
