@@ -46,9 +46,15 @@ Here, you'll find everything you need regarding Experiment 3 - Optical Spectrosc
 4. Repeat for each emission line for that particular discharge tube (either to the left or to the right of the "zero").
 5. Compare with the emission spectrums of the known elements and use them to discover our unknown! Repeat each step for all unknown tubes.
 
-# Raw Data
+# Raw Data + Analysis
+
 The zero point for each tube was at θ = 237.4 degrees!
 The index indicates the order of which the line was measured from the zero point in the left direction.
+
+For the graphed spectra, the wavelengths are directly from the tables in the section Data! The x-axis are the wavelengths in nanometers with the y-axis being irrelevant. Under each heading, the left graph will be the experimental with the values of the right graph being taken directly from the NIST database.
+
+As for the photographed discharge tubes, it's good to note that they appear slightly different in-person compared to online. What may not be a phenomenal indicator of what the "Unknowns" are online, was very useful when initially taking data.
+
 ## Tube "C"
 
 ### Table
@@ -90,6 +96,21 @@ The index indicates the order of which the line was measured from the zero point
  |33 |23.200000| 653.943570| 
  |34 |23.500000| 661.923454| 
 
+### Our Graph vs Found Graph:
+
+<img src="https://github.com/user-attachments/assets/cdec51f2-6b2a-4959-8005-2f702ffebd9c" width="600" height="400" />
+<img src="https://github.com/user-attachments/assets/9872a892-db98-433a-8018-e95b3149cdd8" width="600" height="400" />
+
+### Visual Comparison:
+Both tubes are labeled. On the left side is the Unknown "C", the right is Nitrogen (N^2)!
+
+In the thin part of both tubes, a pinkish-peach light is being emitted. Near each pole where the thin part becomes thick, there is a white/orange (center) to purple (shell) ombre that appears within both tubes. *
+
+<img src="https://github.com/user-attachments/assets/a1c10d1f-3342-46a9-bdcb-5e44e184d15a" width="260" height="400" />
+<img src="https://github.com/user-attachments/assets/dcae8e3e-66c6-44dd-a026-c1f124d5875b" width="260" height="400" />
+
+### "C" Conclusion
+
 ## Tube "B"
 
 ### Table
@@ -127,6 +148,21 @@ The index indicates the order of which the line was measured from the zero point
 |29|24.300000|683.113835|
 |30|24.700000|693.659343|
 
+### Our Graph vs Found Graph:
+
+<img src="https://github.com/user-attachments/assets/1df2e591-b531-41f4-855d-9b76f3b6d02a" width="600" height="400" />
+<img src="https://github.com/user-attachments/assets/be131659-8b85-4f51-af1a-32d069915ea0" width="600" height="400" />
+
+### Visual Comparison:
+Both tubes are labeled. On the left side is the Unknown "B", the right is Neon (Ne)!
+
+In both tubes, a bright, saturated, red is being emitted from both the thin and thick parts of each tube. There is little to no variation within both the tubes and the light being emitted. *
+
+<img src="https://github.com/user-attachments/assets/d41f5ce3-ff37-4c0e-9990-f0a3b26ddc39" width="260" height="400" />
+<img src="https://github.com/user-attachments/assets/89ed22f8-e517-4ebf-b641-423bf39a15be" width="260" height="400" />
+
+### "B" Conclusion
+
 ## Tube "E"
 
 ### Table
@@ -146,48 +182,6 @@ The index indicates the order of which the line was measured from the zero point
 |11|20.600000|584.057136|
 |12|23.400000|659.265498|
 |13|24.700000|693.659343|
-
-# Analysis
-
-For the graphed spectra, the wavelengths are directly from the tables in the section Data! The x-axis are the wavelengths in nanometers with the y-axis being irrelevant. Under each heading, the top graph will be the experimental with the values of the bottom graph being taken directly from the NIST database.
-
-As for the photographed discharge tubes, it's good to note that they appear slightly different in-person compared to online. What may not be a phenomenal indicator of what the "Unknowns" are online, was very useful when initially taking data.
-
-## Tube "C"
-
-### Our Graph vs Found Graph:
-
-<img src="https://github.com/user-attachments/assets/cdec51f2-6b2a-4959-8005-2f702ffebd9c" width="600" height="400" />
-<img src="https://github.com/user-attachments/assets/9872a892-db98-433a-8018-e95b3149cdd8" width="600" height="400" />
-
-### Visual Comparison:
-Both tubes are labeled. On the left side is the Unknown "C", the right is Nitrogen (N^2)!
-
-In the thin part of both tubes, a pinkish-peach light is being emitted. Near each pole where the thin part becomes thick, there is a white/orange (center) to purple (shell) ombre that appears within both tubes. *
-
-<img src="https://github.com/user-attachments/assets/a1c10d1f-3342-46a9-bdcb-5e44e184d15a" width="260" height="400" />
-<img src="https://github.com/user-attachments/assets/dcae8e3e-66c6-44dd-a026-c1f124d5875b" width="260" height="400" />
-
-### "C" Conclusion
-
-## Tube "B"
-
-### Our Graph vs Found Graph:
-
-<img src="https://github.com/user-attachments/assets/1df2e591-b531-41f4-855d-9b76f3b6d02a" width="600" height="400" />
-<img src="https://github.com/user-attachments/assets/be131659-8b85-4f51-af1a-32d069915ea0" width="600" height="400" />
-
-### Visual Comparison:
-Both tubes are labeled. On the left side is the Unknown "B", the right is Neon (Ne)!
-
-In both tubes, a bright, saturated, red is being emitted from both the thin and thick parts of each tube. There is little to no variation within both the tubes and the light being emitted. *
-
-<img src="https://github.com/user-attachments/assets/d41f5ce3-ff37-4c0e-9990-f0a3b26ddc39" width="260" height="400" />
-<img src="https://github.com/user-attachments/assets/89ed22f8-e517-4ebf-b641-423bf39a15be" width="260" height="400" />
-
-### "B" Conclusion
-
-## Tube "E"
 
 ### Our Graph vs Found Graph:
 
