@@ -48,11 +48,14 @@ Here, you'll find everything you need regarding Experiment 3 - Optical Spectrosc
 
 # Raw Data + Analysis
 
+Data Table:
 The zero point for each tube was at θ = 237.4 degrees!
 The index indicates the order of which the line was measured from the zero point in the left direction.
 
+Our Graph vs Found Graph:
 For the graphed spectra, the wavelengths are directly from the tables in the section Data! The x-axis are the wavelengths in nanometers with the y-axis being irrelevant. Under each heading, the left graph will be the experimental with the values of the right graph being taken directly from the NIST database.
 
+Visual Comparison:
 As for the photographed discharge tubes, it's good to note that they appear slightly different in-person compared to online. What may not be a phenomenal indicator of what the "Unknowns" are online, was very useful when initially taking data.
 
 ## Tube "C"
