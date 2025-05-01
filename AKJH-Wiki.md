@@ -39,7 +39,7 @@ Here, you'll find everything you need regarding Experiment 3 - Optical Spectrosc
 
 
 
-### Methods and Setup:
+### Procedure:
 1. Find our zero-point using the telescope – where the crosshair lines of the eyepiece center the discharge tube's emitted light. 
 2. Pick an emission line by moving the telescope, center it with the crosshair lines of the eyepiece, and take note of the angle the telescope is at.  
 3. Solve for the line's wavelength using the equation: $$λ = {{1660nm * sin(Δθ)} \over n}$$
