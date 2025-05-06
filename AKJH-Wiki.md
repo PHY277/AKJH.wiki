@@ -204,3 +204,5 @@ In both tubes, a peach light is being emitted. In the thin parts of both tubes, 
 <img src="https://github.com/user-attachments/assets/edac3a80-c4ef-40f9-a2ca-a5b961419c2f" width="260" height="400" />
 
 ### "E" Conclusion
+
+Of all the tubes we analyzed, tube E had the most dispersed spectrum. Its range was roughly 400-650nm but there was a very high concentration of lines from 400-450nm. As usual we relied on the NIST database, Electro-Techno Products to tell us which element these characteristics belong to. Our guess this time around was helium. Finally we performed a visual comparison in order to be reassured of our claim. 
