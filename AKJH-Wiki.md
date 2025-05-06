@@ -114,7 +114,7 @@ In the thin part of both tubes, a pinkish-peach light is being emitted. Near eac
 
 ### "C" Conclusion
 
-Tube C's measured emission lines spanned a wide range with clusters in the violet-blue (400-500nm) region and the yellow-red (500-600nm) regions. With this information in hand, we went to the NIST database, and the Electro-Techno Products spectrum tube page in order to narrow down our options. 
+Tube C's measured emission lines spanned a wide range with clusters in the violet-blue (400-500nm) region and the yellow-red (500-600nm) regions. With this information in hand, we went to the NIST database, and the Electro-Techno Products spectrum tube page in order to narrow down our options. After sifting through the data, we concluded that molecular nitrogen was the best fit to our data. Furthermore, we made a visual comparison between tube C and a tube known to be nitrogen while both were connected to the power supply for more evidence to support our claim. In the end we concluded that tube C is most likely a nitrogen tube.
 
 ## Tube "B"
 
