@@ -168,6 +168,8 @@ In both tubes, a bright, saturated, red is being emitted from both the thin and 
 
 ### "B" Conclusion
 
+Tube B had a lesser span than tube C, but considerably more grouping of lines in one region. The spectrum ranged from 500-700nm but there was notable clustering in the yellow-red region (575-675nm). Again we went to the NIST database, and the Electro-Techno Products spectrum tube page to get a better idea of which element we were dealing with. This time we thought it might be neon. The strong yellow-red lines were a big indicator. We reemployed our visual comparison strategy, and concluded that tube B is most likely a neon tube.
+
 ## Tube "E"
 
 ### Data Table
